@@ -1,216 +1,25 @@
 ﻿{
-  "date": "2026-12-02",
-  "run_at": "2026-12-02 16:54:40",
+  "date": "2026-12-03",
+  "run_at": "2026-12-03 21:31:25",
   "analysis_1d": {
     "window": "1D",
-    "signal_day": "2026-10-23",
-    "eval_day": "2026-12-02",
+    "signal_day": "2026-12-02",
+    "eval_day": "2026-12-03",
     "total_signals": 20,
-    "winners": 7,
-    "losers": 9,
+    "winners": 14,
+    "losers": 1,
     "failures": [
       {
-        "rank": 2,
-        "code": "089890",
-        "name": "코세스",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 39500,
-        "exit_price": 38600,
-        "expected_return_5d": 0.0,
-        "actual_return": -2.28,
-        "miss_by": -2.28,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "flow_weakening",
-          "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "intraday_reversal",
-            "open": 41900,
-            "high": 43450,
-            "close": 38600,
-            "intra_drop_pct": -7.88,
-            "interpretation": "갭상승 후 장중 하락 (-7.88%) — 매도세 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 2
-      },
-      {
-        "rank": 6,
-        "code": "001510",
-        "name": "SK증권",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 2080,
-        "exit_price": 1846,
-        "expected_return_5d": 0.0,
-        "actual_return": -11.25,
-        "miss_by": -11.25,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 12278678,
-          "eval_day_volume": 1564853,
-          "change_pct": -87.3,
-          "interpretation": "거래량 급감 (-87.3%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 12278678,
-            "eval_day_volume": 1564853,
-            "change_pct": -87.3,
-            "interpretation": "거래량 급감 (-87.3%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 1880,
-            "close": 1846,
-            "gap_pct": -9.62,
-            "interpretation": "갭하락 시작 (시초가 -9.62%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 10,
-        "code": "005930",
-        "name": "삼성전자",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 213500,
-        "exit_price": 194800,
-        "expected_return_5d": 0.0,
-        "actual_return": -8.76,
-        "miss_by": -8.76,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "gap_down",
-          "open": 197300,
-          "close": 194800,
-          "gap_pct": -7.59,
-          "interpretation": "갭하락 시작 (시초가 -7.59%) — 매도 압력 우세",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "gap_down",
-            "open": 197300,
-            "close": 194800,
-            "gap_pct": -7.59,
-            "interpretation": "갭하락 시작 (시초가 -7.59%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 1
-      },
-      {
-        "rank": 11,
-        "code": "010140",
-        "name": "삼성중공업",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 16680,
-        "exit_price": 16150,
-        "expected_return_5d": 0.0,
-        "actual_return": -3.18,
-        "miss_by": -3.18,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "gap_down",
-          "open": 16150,
-          "close": 16150,
-          "gap_pct": -3.18,
-          "interpretation": "갭하락 시작 (시초가 -3.18%) — 매도 압력 우세",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "gap_down",
-            "open": 16150,
-            "close": 16150,
-            "gap_pct": -3.18,
-            "interpretation": "갭하락 시작 (시초가 -3.18%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 1
-      },
-      {
-        "rank": 13,
-        "code": "078350",
-        "name": "한양디지텍",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 34150,
-        "exit_price": 22850,
-        "expected_return_5d": 0.0,
-        "actual_return": -33.09,
-        "miss_by": -33.09,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 512426,
-          "eval_day_volume": 255112,
-          "change_pct": -50.2,
-          "interpretation": "거래량 급감 (-50.2%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 512426,
-            "eval_day_volume": 255112,
-            "change_pct": -50.2,
-            "interpretation": "거래량 급감 (-50.2%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "overheating",
-            "signal_day_change": 5.73,
-            "eval_day_change": -33.09,
-            "interpretation": "과열 후 조정 (어제 +5.7% → 오늘 -33.1%) — 차익실현 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 22400,
-            "close": 22850,
-            "gap_pct": -34.41,
-            "interpretation": "갭하락 시작 (시초가 -34.41%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
         "rank": 15,
-        "code": "006360",
-        "name": "GS건설",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 29200,
-        "exit_price": 29000,
+        "code": "011200",
+        "name": "HMM",
+        "signal_day": "2026-12-02",
+        "eval_day": "2026-12-03",
+        "entry_price": 23200,
+        "exit_price": 23100,
         "expected_return_5d": 0.0,
-        "actual_return": -0.68,
-        "miss_by": -0.68,
+        "actual_return": -0.43,
+        "miss_by": -0.43,
         "failure_type": "absolute_loss",
         "main_reason": {
           "factor": "flow_weakening",
@@ -218,6 +27,14 @@
           "impact": "high"
         },
         "evidence": [
+          {
+            "factor": "volume_drop",
+            "signal_day_volume": 888366,
+            "eval_day_volume": 783090,
+            "change_pct": -11.9,
+            "interpretation": "거래량 감소 (-11.9%)",
+            "impact": "medium"
+          },
           {
             "factor": "flow_weakening",
             "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
@@ -225,232 +42,59 @@
           },
           {
             "factor": "intraday_reversal",
-            "open": 29800,
-            "high": 30700,
-            "close": 29000,
-            "intra_drop_pct": -2.68,
-            "interpretation": "갭상승 후 장중 하락 (-2.68%) — 매도세 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 2
-      },
-      {
-        "rank": 17,
-        "code": "441270",
-        "name": "파인엠텍",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 11370,
-        "exit_price": 6590,
-        "expected_return_5d": 0.0,
-        "actual_return": -42.04,
-        "miss_by": -42.04,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 4444211,
-          "eval_day_volume": 339265,
-          "change_pct": -92.4,
-          "interpretation": "거래량 급감 (-92.4%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 4444211,
-            "eval_day_volume": 339265,
-            "change_pct": -92.4,
-            "interpretation": "거래량 급감 (-92.4%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "overheating",
-            "signal_day_change": 12.46,
-            "eval_day_change": -42.04,
-            "interpretation": "과열 후 조정 (어제 +12.5% → 오늘 -42.0%) — 차익실현 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 6600,
-            "close": 6590,
-            "gap_pct": -41.95,
-            "interpretation": "갭하락 시작 (시초가 -41.95%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 4
-      },
-      {
-        "rank": 18,
-        "code": "000100",
-        "name": "유한양행",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 84800,
-        "exit_price": 79500,
-        "expected_return_5d": 0.0,
-        "actual_return": -6.25,
-        "miss_by": -6.25,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 386541,
-          "eval_day_volume": 224130,
-          "change_pct": -42.0,
-          "interpretation": "거래량 급감 (-42.0%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 386541,
-            "eval_day_volume": 224130,
-            "change_pct": -42.0,
-            "interpretation": "거래량 급감 (-42.0%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 80800,
-            "close": 79500,
-            "gap_pct": -4.72,
-            "interpretation": "갭하락 시작 (시초가 -4.72%) — 매도 압력 우세",
+            "open": 23400,
+            "high": 23550,
+            "close": 23100,
+            "intra_drop_pct": -1.28,
+            "interpretation": "갭상승 후 장중 하락 (-1.28%) — 매도세 우세",
             "impact": "high"
           }
         ],
         "evidence_count": 3
-      },
-      {
-        "rank": 20,
-        "code": "015760",
-        "name": "한국전력",
-        "signal_day": "2026-10-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 28600,
-        "exit_price": 26250,
-        "expected_return_5d": 0.0,
-        "actual_return": -8.22,
-        "miss_by": -8.22,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "flow_weakening",
-          "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 26550,
-            "close": 26250,
-            "gap_pct": -7.17,
-            "interpretation": "갭하락 시작 (시초가 -7.17%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 2
       }
     ],
     "pattern_stats": {
-      "flow_weakening": 6,
-      "intraday_reversal": 2,
-      "volume_drop": 4,
-      "gap_down": 7,
-      "overheating": 2
+      "volume_drop": 1,
+      "flow_weakening": 1,
+      "intraday_reversal": 1
     },
-    "most_common_failure": "gap_down"
+    "most_common_failure": "volume_drop"
   },
   "analysis_5d": {
     "window": "5D",
-    "signal_day": "2026-09-23",
-    "eval_day": "2026-12-02",
+    "signal_day": "2026-10-15",
+    "eval_day": "2026-12-03",
     "total_signals": 20,
-    "winners": 0,
-    "losers": 13,
+    "winners": 4,
+    "losers": 7,
     "failures": [
       {
         "rank": 1,
-        "code": "005930",
-        "name": "삼성전자",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 286500,
-        "exit_price": 194800,
+        "code": "032640",
+        "name": "LG유플러스",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 15050,
+        "exit_price": 14550,
         "expected_return_5d": 0.0,
-        "actual_return": -32.01,
-        "miss_by": -32.01,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "gap_down",
-          "open": 197300,
-          "close": 194800,
-          "gap_pct": -31.13,
-          "interpretation": "갭하락 시작 (시초가 -31.13%) — 매도 압력 우세",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 20864376,
-            "eval_day_volume": 15809094,
-            "change_pct": -24.2,
-            "interpretation": "거래량 감소 (-24.2%)",
-            "impact": "medium"
-          },
-          {
-            "factor": "gap_down",
-            "open": 197300,
-            "close": 194800,
-            "gap_pct": -31.13,
-            "interpretation": "갭하락 시작 (시초가 -31.13%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 2
-      },
-      {
-        "rank": 2,
-        "code": "093370",
-        "name": "후성",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 13940,
-        "exit_price": 9290,
-        "expected_return_5d": 0.0,
-        "actual_return": -33.36,
-        "miss_by": -33.36,
+        "actual_return": -3.32,
+        "miss_by": -3.32,
         "failure_type": "absolute_loss",
         "main_reason": {
           "factor": "volume_drop",
-          "signal_day_volume": 7496102,
-          "eval_day_volume": 1694562,
-          "change_pct": -77.4,
-          "interpretation": "거래량 급감 (-77.4%) — 관심 식음",
+          "signal_day_volume": 1341031,
+          "eval_day_volume": 735521,
+          "change_pct": -45.2,
+          "interpretation": "거래량 급감 (-45.2%) — 관심 식음",
           "impact": "high"
         },
         "evidence": [
           {
             "factor": "volume_drop",
-            "signal_day_volume": 7496102,
-            "eval_day_volume": 1694562,
-            "change_pct": -77.4,
-            "interpretation": "거래량 급감 (-77.4%) — 관심 식음",
+            "signal_day_volume": 1341031,
+            "eval_day_volume": 735521,
+            "change_pct": -45.2,
+            "interpretation": "거래량 급감 (-45.2%) — 관심 식음",
             "impact": "high"
           },
           {
@@ -460,26 +104,234 @@
           },
           {
             "factor": "gap_down",
-            "open": 9450,
-            "close": 9290,
-            "gap_pct": -32.21,
-            "interpretation": "갭하락 시작 (시초가 -32.21%) — 매도 압력 우세",
+            "open": 14410,
+            "close": 14550,
+            "gap_pct": -4.25,
+            "interpretation": "갭하락 시작 (시초가 -4.25%) — 매도 압력 우세",
             "impact": "high"
           }
         ],
         "evidence_count": 3
       },
       {
-        "rank": 3,
-        "code": "036930",
-        "name": "주성엔지니어링",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 209500,
-        "exit_price": 165100,
+        "rank": 4,
+        "code": "086790",
+        "name": "하나금융지주",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 124000,
+        "exit_price": 121300,
         "expected_return_5d": 0.0,
-        "actual_return": -21.19,
-        "miss_by": -21.19,
+        "actual_return": -2.18,
+        "miss_by": -2.18,
+        "failure_type": "absolute_loss",
+        "main_reason": {
+          "factor": "volume_drop",
+          "signal_day_volume": 966936,
+          "eval_day_volume": 439782,
+          "change_pct": -54.5,
+          "interpretation": "거래량 급감 (-54.5%) — 관심 식음",
+          "impact": "high"
+        },
+        "evidence": [
+          {
+            "factor": "volume_drop",
+            "signal_day_volume": 966936,
+            "eval_day_volume": 439782,
+            "change_pct": -54.5,
+            "interpretation": "거래량 급감 (-54.5%) — 관심 식음",
+            "impact": "high"
+          },
+          {
+            "factor": "flow_weakening",
+            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
+            "impact": "high"
+          },
+          {
+            "factor": "gap_down",
+            "open": 122700,
+            "close": 121300,
+            "gap_pct": -1.05,
+            "interpretation": "갭하락 시작 (시초가 -1.05%) — 매도 압력 우세",
+            "impact": "high"
+          }
+        ],
+        "evidence_count": 3
+      },
+      {
+        "rank": 6,
+        "code": "055550",
+        "name": "신한지주",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 96100,
+        "exit_price": 87500,
+        "expected_return_5d": 0.0,
+        "actual_return": -8.95,
+        "miss_by": -8.95,
+        "failure_type": "absolute_loss",
+        "main_reason": {
+          "factor": "volume_drop",
+          "signal_day_volume": 1363659,
+          "eval_day_volume": 767564,
+          "change_pct": -43.7,
+          "interpretation": "거래량 급감 (-43.7%) — 관심 식음",
+          "impact": "high"
+        },
+        "evidence": [
+          {
+            "factor": "volume_drop",
+            "signal_day_volume": 1363659,
+            "eval_day_volume": 767564,
+            "change_pct": -43.7,
+            "interpretation": "거래량 급감 (-43.7%) — 관심 식음",
+            "impact": "high"
+          },
+          {
+            "factor": "flow_weakening",
+            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
+            "impact": "high"
+          },
+          {
+            "factor": "gap_down",
+            "open": 89500,
+            "close": 87500,
+            "gap_pct": -6.87,
+            "interpretation": "갭하락 시작 (시초가 -6.87%) — 매도 압력 우세",
+            "impact": "high"
+          }
+        ],
+        "evidence_count": 3
+      },
+      {
+        "rank": 7,
+        "code": "005930",
+        "name": "삼성전자",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 207500,
+        "exit_price": 200000,
+        "expected_return_5d": 0.0,
+        "actual_return": -3.61,
+        "miss_by": -3.61,
+        "failure_type": "absolute_loss",
+        "main_reason": {
+          "factor": "volume_drop",
+          "signal_day_volume": 34330565,
+          "eval_day_volume": 14065306,
+          "change_pct": -59.0,
+          "interpretation": "거래량 급감 (-59.0%) — 관심 식음",
+          "impact": "high"
+        },
+        "evidence": [
+          {
+            "factor": "volume_drop",
+            "signal_day_volume": 34330565,
+            "eval_day_volume": 14065306,
+            "change_pct": -59.0,
+            "interpretation": "거래량 급감 (-59.0%) — 관심 식음",
+            "impact": "high"
+          },
+          {
+            "factor": "gap_down",
+            "open": 195500,
+            "close": 200000,
+            "gap_pct": -5.78,
+            "interpretation": "갭하락 시작 (시초가 -5.78%) — 매도 압력 우세",
+            "impact": "high"
+          }
+        ],
+        "evidence_count": 2
+      },
+      {
+        "rank": 8,
+        "code": "011200",
+        "name": "HMM",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 23250,
+        "exit_price": 23100,
+        "expected_return_5d": 0.0,
+        "actual_return": -0.65,
+        "miss_by": -0.65,
+        "failure_type": "absolute_loss",
+        "main_reason": {
+          "factor": "volume_drop",
+          "signal_day_volume": 3564080,
+          "eval_day_volume": 783090,
+          "change_pct": -78.0,
+          "interpretation": "거래량 급감 (-78.0%) — 관심 식음",
+          "impact": "high"
+        },
+        "evidence": [
+          {
+            "factor": "volume_drop",
+            "signal_day_volume": 3564080,
+            "eval_day_volume": 783090,
+            "change_pct": -78.0,
+            "interpretation": "거래량 급감 (-78.0%) — 관심 식음",
+            "impact": "high"
+          },
+          {
+            "factor": "flow_weakening",
+            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
+            "impact": "high"
+          },
+          {
+            "factor": "intraday_reversal",
+            "open": 23400,
+            "high": 23550,
+            "close": 23100,
+            "intra_drop_pct": -1.28,
+            "interpretation": "갭상승 후 장중 하락 (-1.28%) — 매도세 우세",
+            "impact": "high"
+          }
+        ],
+        "evidence_count": 3
+      },
+      {
+        "rank": 13,
+        "code": "353200",
+        "name": "대덕전자",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 122700,
+        "exit_price": 91600,
+        "expected_return_5d": 0.0,
+        "actual_return": -25.35,
+        "miss_by": -25.35,
+        "failure_type": "absolute_loss",
+        "main_reason": {
+          "factor": "gap_down",
+          "open": 83900,
+          "close": 91600,
+          "gap_pct": -31.62,
+          "interpretation": "갭하락 시작 (시초가 -31.62%) — 매도 압력 우세",
+          "impact": "high"
+        },
+        "evidence": [
+          {
+            "factor": "gap_down",
+            "open": 83900,
+            "close": 91600,
+            "gap_pct": -31.62,
+            "interpretation": "갭하락 시작 (시초가 -31.62%) — 매도 압력 우세",
+            "impact": "high"
+          }
+        ],
+        "evidence_count": 1
+      },
+      {
+        "rank": 20,
+        "code": "017670",
+        "name": "SK텔레콤",
+        "signal_day": "2026-10-15",
+        "eval_day": "2026-12-03",
+        "entry_price": 77700,
+        "exit_price": 71000,
+        "expected_return_5d": 0.0,
+        "actual_return": -8.62,
+        "miss_by": -8.62,
         "failure_type": "absolute_loss",
         "main_reason": {
           "factor": "flow_weakening",
@@ -494,442 +346,21 @@
           },
           {
             "factor": "gap_down",
-            "open": 170400,
-            "close": 165100,
-            "gap_pct": -18.66,
-            "interpretation": "갭하락 시작 (시초가 -18.66%) — 매도 압력 우세",
+            "open": 68700,
+            "close": 71000,
+            "gap_pct": -11.58,
+            "interpretation": "갭하락 시작 (시초가 -11.58%) — 매도 압력 우세",
             "impact": "high"
           }
         ],
         "evidence_count": 2
-      },
-      {
-        "rank": 4,
-        "code": "403870",
-        "name": "HPSP",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 55600,
-        "exit_price": 43900,
-        "expected_return_5d": 0.0,
-        "actual_return": -21.04,
-        "miss_by": -21.04,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "gap_down",
-          "open": 43000,
-          "close": 43900,
-          "gap_pct": -22.66,
-          "interpretation": "갭하락 시작 (시초가 -22.66%) — 매도 압력 우세",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "gap_down",
-            "open": 43000,
-            "close": 43900,
-            "gap_pct": -22.66,
-            "interpretation": "갭하락 시작 (시초가 -22.66%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 1
-      },
-      {
-        "rank": 5,
-        "code": "402340",
-        "name": "SK스퀘어",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 1181000,
-        "exit_price": 832000,
-        "expected_return_5d": 0.0,
-        "actual_return": -29.55,
-        "miss_by": -29.55,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "gap_down",
-          "open": 845000,
-          "close": 832000,
-          "gap_pct": -28.45,
-          "interpretation": "갭하락 시작 (시초가 -28.45%) — 매도 압력 우세",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 963292,
-            "eval_day_volume": 717373,
-            "change_pct": -25.5,
-            "interpretation": "거래량 감소 (-25.5%)",
-            "impact": "medium"
-          },
-          {
-            "factor": "gap_down",
-            "open": 845000,
-            "close": 832000,
-            "gap_pct": -28.45,
-            "interpretation": "갭하락 시작 (시초가 -28.45%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 2
-      },
-      {
-        "rank": 6,
-        "code": "024110",
-        "name": "기업은행",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 20450,
-        "exit_price": 18930,
-        "expected_return_5d": 0.0,
-        "actual_return": -7.43,
-        "miss_by": -7.43,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 1485880,
-          "eval_day_volume": 971987,
-          "change_pct": -34.6,
-          "interpretation": "거래량 급감 (-34.6%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 1485880,
-            "eval_day_volume": 971987,
-            "change_pct": -34.6,
-            "interpretation": "거래량 급감 (-34.6%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 18780,
-            "close": 18930,
-            "gap_pct": -8.17,
-            "interpretation": "갭하락 시작 (시초가 -8.17%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 8,
-        "code": "000660",
-        "name": "SK하이닉스",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 1863000,
-        "exit_price": 1286000,
-        "expected_return_5d": 0.0,
-        "actual_return": -30.97,
-        "miss_by": -30.97,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "gap_down",
-          "open": 1304000,
-          "close": 1286000,
-          "gap_pct": -30.01,
-          "interpretation": "갭하락 시작 (시초가 -30.01%) — 매도 압력 우세",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "gap_down",
-            "open": 1304000,
-            "close": 1286000,
-            "gap_pct": -30.01,
-            "interpretation": "갭하락 시작 (시초가 -30.01%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 1
-      },
-      {
-        "rank": 9,
-        "code": "240810",
-        "name": "원익IPS",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 132400,
-        "exit_price": 74200,
-        "expected_return_5d": 0.0,
-        "actual_return": -43.96,
-        "miss_by": -43.96,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 2584001,
-          "eval_day_volume": 671235,
-          "change_pct": -74.0,
-          "interpretation": "거래량 급감 (-74.0%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 2584001,
-            "eval_day_volume": 671235,
-            "change_pct": -74.0,
-            "interpretation": "거래량 급감 (-74.0%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 75300,
-            "close": 74200,
-            "gap_pct": -43.13,
-            "interpretation": "갭하락 시작 (시초가 -43.13%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 11,
-        "code": "007660",
-        "name": "이수페타시스",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 119200,
-        "exit_price": 79600,
-        "expected_return_5d": 0.0,
-        "actual_return": -33.22,
-        "miss_by": -33.22,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "overheating",
-          "signal_day_change": 5.58,
-          "eval_day_change": -33.22,
-          "interpretation": "과열 후 조정 (어제 +5.6% → 오늘 -33.2%) — 차익실현 추정",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "overheating",
-            "signal_day_change": 5.58,
-            "eval_day_change": -33.22,
-            "interpretation": "과열 후 조정 (어제 +5.6% → 오늘 -33.2%) — 차익실현 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 80400,
-            "close": 79600,
-            "gap_pct": -32.55,
-            "interpretation": "갭하락 시작 (시초가 -32.55%) — 매도 압력 우세",
-            "impact": "high"
-          },
-          {
-            "factor": "negative_news",
-            "today_score": -1.0,
-            "interpretation": "부정 뉴스 감지 (악재 키워드 노출)",
-            "impact": "medium"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 12,
-        "code": "353200",
-        "name": "대덕전자",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 119200,
-        "exit_price": 84500,
-        "expected_return_5d": 0.0,
-        "actual_return": -29.11,
-        "miss_by": -29.11,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "overheating",
-          "signal_day_change": 6.14,
-          "eval_day_change": -29.11,
-          "interpretation": "과열 후 조정 (어제 +6.1% → 오늘 -29.1%) — 차익실현 추정",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 1578412,
-            "eval_day_volume": 1216702,
-            "change_pct": -22.9,
-            "interpretation": "거래량 감소 (-22.9%)",
-            "impact": "medium"
-          },
-          {
-            "factor": "overheating",
-            "signal_day_change": 6.14,
-            "eval_day_change": -29.11,
-            "interpretation": "과열 후 조정 (어제 +6.1% → 오늘 -29.1%) — 차익실현 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 86000,
-            "close": 84500,
-            "gap_pct": -27.85,
-            "interpretation": "갭하락 시작 (시초가 -27.85%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 14,
-        "code": "009830",
-        "name": "한화솔루션",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 29400,
-        "exit_price": 23100,
-        "expected_return_5d": 0.0,
-        "actual_return": -21.43,
-        "miss_by": -21.43,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "overheating",
-          "signal_day_change": 7.1,
-          "eval_day_change": -21.43,
-          "interpretation": "과열 후 조정 (어제 +7.1% → 오늘 -21.4%) — 차익실현 추정",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 3892862,
-            "eval_day_volume": 2775200,
-            "change_pct": -28.7,
-            "interpretation": "거래량 감소 (-28.7%)",
-            "impact": "medium"
-          },
-          {
-            "factor": "overheating",
-            "signal_day_change": 7.1,
-            "eval_day_change": -21.43,
-            "interpretation": "과열 후 조정 (어제 +7.1% → 오늘 -21.4%) — 차익실현 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 22850,
-            "close": 23100,
-            "gap_pct": -22.28,
-            "interpretation": "갭하락 시작 (시초가 -22.28%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 16,
-        "code": "036540",
-        "name": "SFA반도체",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 10570,
-        "exit_price": 8970,
-        "expected_return_5d": 0.0,
-        "actual_return": -15.14,
-        "miss_by": -15.14,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 6183347,
-          "eval_day_volume": 3297320,
-          "change_pct": -46.7,
-          "interpretation": "거래량 급감 (-46.7%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 6183347,
-            "eval_day_volume": 3297320,
-            "change_pct": -46.7,
-            "interpretation": "거래량 급감 (-46.7%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 9630,
-            "close": 8970,
-            "gap_pct": -8.89,
-            "interpretation": "갭하락 시작 (시초가 -8.89%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
-      },
-      {
-        "rank": 17,
-        "code": "003490",
-        "name": "대한항공",
-        "signal_day": "2026-09-23",
-        "eval_day": "2026-12-02",
-        "entry_price": 31500,
-        "exit_price": 30750,
-        "expected_return_5d": 0.0,
-        "actual_return": -2.38,
-        "miss_by": -2.38,
-        "failure_type": "absolute_loss",
-        "main_reason": {
-          "factor": "volume_drop",
-          "signal_day_volume": 4154511,
-          "eval_day_volume": 1468903,
-          "change_pct": -64.6,
-          "interpretation": "거래량 급감 (-64.6%) — 관심 식음",
-          "impact": "high"
-        },
-        "evidence": [
-          {
-            "factor": "volume_drop",
-            "signal_day_volume": 4154511,
-            "eval_day_volume": 1468903,
-            "change_pct": -64.6,
-            "interpretation": "거래량 급감 (-64.6%) — 관심 식음",
-            "impact": "high"
-          },
-          {
-            "factor": "flow_weakening",
-            "interpretation": "외국인/기관 매수상위 제외 — 수급 약화 추정",
-            "impact": "high"
-          },
-          {
-            "factor": "gap_down",
-            "open": 31100,
-            "close": 30750,
-            "gap_pct": -1.27,
-            "interpretation": "갭하락 시작 (시초가 -1.27%) — 매도 압력 우세",
-            "impact": "high"
-          }
-        ],
-        "evidence_count": 3
       }
     ],
     "pattern_stats": {
-      "volume_drop": 9,
-      "gap_down": 13,
-      "flow_weakening": 6,
-      "overheating": 3,
-      "negative_news": 1
+      "volume_drop": 5,
+      "flow_weakening": 5,
+      "gap_down": 6,
+      "intraday_reversal": 1
     },
     "most_common_failure": "gap_down"
   }
