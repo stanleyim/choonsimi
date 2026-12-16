@@ -1,36 +1,10 @@
 ﻿{
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "year": 2026,
   "quarter": "3Q",
   "count": 126,
   "errors": 1,
   "stocks": [
-    {
-      "code": "316140",
-      "equity": 40693412000000,
-      "total_debt": 595320681000000,
-      "net_income": 1079961000000,
-      "op_growth": 0,
-      "roe": 2.65,
-      "debt_ratio": 1462.94,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "우리금융지주"
-    },
-    {
-      "code": "002630",
-      "equity": 70617832965,
-      "total_debt": 10767397239,
-      "net_income": -3099654115,
-      "op_growth": 0,
-      "roe": -4.39,
-      "debt_ratio": 15.25,
-      "year": 2026,
-      "quarter": "2Q",
-      "reprt_code": "11012",
-      "name": "오리엔트바이오"
-    },
     {
       "code": "004540",
       "equity": 156748885016,
@@ -58,17 +32,41 @@
       "name": "삼성전자"
     },
     {
-      "code": "003490",
-      "equity": 11881033759470,
-      "total_debt": 42632477362106,
-      "net_income": 1264434188545,
+      "code": "002630",
+      "equity": 70617832965,
+      "total_debt": 10767397239,
+      "net_income": -3099654115,
       "op_growth": 0,
-      "roe": 10.64,
-      "debt_ratio": 358.83,
+      "roe": -4.39,
+      "debt_ratio": 15.25,
+      "year": 2026,
+      "quarter": "2Q",
+      "reprt_code": "11012",
+      "name": "오리엔트바이오"
+    },
+    {
+      "code": "316140",
+      "equity": 40693412000000,
+      "total_debt": 595320681000000,
+      "net_income": 1079961000000,
+      "op_growth": 0,
+      "roe": 2.65,
+      "debt_ratio": 1462.94,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "대한항공"
+      "name": "우리금융지주"
+    },
+    {
+      "code": "024110",
+      "equity": 38126101000000,
+      "total_debt": 480587041000000,
+      "op_growth": 0,
+      "debt_ratio": 1260.52,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "기업은행"
     },
     {
       "code": "000660",
@@ -84,6 +82,19 @@
       "name": "SK하이닉스"
     },
     {
+      "code": "003490",
+      "equity": 11881033759470,
+      "total_debt": 42632477362106,
+      "net_income": 1264434188545,
+      "op_growth": 0,
+      "roe": 10.64,
+      "debt_ratio": 358.83,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "대한항공"
+    },
+    {
       "code": "030000",
       "equity": 1533567215994,
       "total_debt": 1637591535979,
@@ -95,6 +106,19 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "제일기획"
+    },
+    {
+      "code": "032640",
+      "equity": 9268229000000,
+      "total_debt": 11370991000000,
+      "net_income": 183086000000,
+      "op_growth": 0,
+      "roe": 1.98,
+      "debt_ratio": 122.69,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "LG유플러스"
     },
     {
       "code": "086790",
@@ -136,17 +160,6 @@
       "name": "한화생명"
     },
     {
-      "code": "024110",
-      "equity": 38126101000000,
-      "total_debt": 480587041000000,
-      "op_growth": 0,
-      "debt_ratio": 1260.52,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "기업은행"
-    },
-    {
       "code": "004830",
       "equity": 91678479982,
       "total_debt": 52087867554,
@@ -160,17 +173,17 @@
       "name": "덕성"
     },
     {
-      "code": "032640",
-      "equity": 9268229000000,
-      "total_debt": 11370991000000,
-      "net_income": 183086000000,
+      "code": "010140",
+      "equity": 4125431959462,
+      "total_debt": 11913750559681,
+      "net_income": 470806438429,
       "op_growth": 0,
-      "roe": 1.98,
-      "debt_ratio": 122.69,
+      "roe": 11.41,
+      "debt_ratio": 288.79,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "LG유플러스"
+      "name": "삼성중공업"
     },
     {
       "code": "035250",
@@ -184,19 +197,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "강원랜드"
-    },
-    {
-      "code": "034020",
-      "equity": 11485986000000,
-      "total_debt": 16723830000000,
-      "net_income": 14876000000,
-      "op_growth": 0,
-      "roe": 0.13,
-      "debt_ratio": 145.6,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "두산에너빌리티"
     },
     {
       "code": "028670",
@@ -225,17 +225,17 @@
       "name": "현대약품"
     },
     {
-      "code": "010140",
-      "equity": 4125431959462,
-      "total_debt": 11913750559681,
-      "net_income": 470806438429,
+      "code": "034020",
+      "equity": 11485986000000,
+      "total_debt": 16723830000000,
+      "net_income": 14876000000,
       "op_growth": 0,
-      "roe": 11.41,
-      "debt_ratio": 288.79,
+      "roe": 0.13,
+      "debt_ratio": 145.6,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "삼성중공업"
+      "name": "두산에너빌리티"
     },
     {
       "code": "138930",
@@ -251,17 +251,17 @@
       "name": "BNK금융지주"
     },
     {
-      "code": "055550",
-      "equity": 62197858000000,
-      "total_debt": 767697301000000,
-      "net_income": 1609753000000,
+      "code": "018880",
+      "equity": 3690367053407,
+      "total_debt": 6080685943133,
+      "net_income": -142178240390,
       "op_growth": 0,
-      "roe": 2.59,
-      "debt_ratio": 1234.28,
+      "roe": -3.85,
+      "debt_ratio": 164.77,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "신한지주"
+      "name": "한온시스템"
     },
     {
       "code": "011200",
@@ -277,17 +277,17 @@
       "name": "HMM"
     },
     {
-      "code": "018880",
-      "equity": 3690367053407,
-      "total_debt": 6080685943133,
-      "net_income": -142178240390,
+      "code": "055550",
+      "equity": 62197858000000,
+      "total_debt": 767697301000000,
+      "net_income": 1609753000000,
       "op_growth": 0,
-      "roe": -3.85,
-      "debt_ratio": 164.77,
+      "roe": 2.59,
+      "debt_ratio": 1234.28,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "한온시스템"
+      "name": "신한지주"
     },
     {
       "code": "047040",
@@ -355,6 +355,19 @@
       "name": "대한해운"
     },
     {
+      "code": "035720",
+      "equity": 14997501855409,
+      "total_debt": 11594069700917,
+      "net_income": 177679172533,
+      "op_growth": 0,
+      "roe": 1.18,
+      "debt_ratio": 77.31,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "카카오"
+    },
+    {
       "code": "064400",
       "equity": 3032089771000,
       "total_debt": 1970572022000,
@@ -368,6 +381,19 @@
       "name": "LG씨엔에스"
     },
     {
+      "code": "105560",
+      "equity": 62497278000000,
+      "total_debt": 788943073000000,
+      "net_income": 1764589000000,
+      "op_growth": 0,
+      "roe": 2.82,
+      "debt_ratio": 1262.36,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "KB금융"
+    },
+    {
       "code": "323410",
       "equity": 6754384000000,
       "total_debt": 73569493000000,
@@ -377,15 +403,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "카카오뱅크"
-    },
-    {
-      "code": "005940",
-      "net_income": 383644000000,
-      "op_growth": 0,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "NH투자증권"
     },
     {
       "code": "028050",
@@ -401,6 +418,15 @@
       "name": "삼성E&A"
     },
     {
+      "code": "005940",
+      "net_income": 383644000000,
+      "op_growth": 0,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "NH투자증권"
+    },
+    {
       "code": "161390",
       "equity": 14279410877727,
       "total_debt": 12430621104078,
@@ -412,32 +438,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "한국타이어앤테크놀로지"
-    },
-    {
-      "code": "035720",
-      "equity": 14997501855409,
-      "total_debt": 11594069700917,
-      "net_income": 177679172533,
-      "op_growth": 0,
-      "roe": 1.18,
-      "debt_ratio": 77.31,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "카카오"
-    },
-    {
-      "code": "105560",
-      "equity": 62497278000000,
-      "total_debt": 788943073000000,
-      "net_income": 1764589000000,
-      "op_growth": 0,
-      "roe": 2.82,
-      "debt_ratio": 1262.36,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "KB금융"
     },
     {
       "code": "010950",
@@ -462,6 +462,17 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "한화솔루션"
+    },
+    {
+      "code": "001440",
+      "equity": 1980130045247,
+      "total_debt": 2066665504990,
+      "op_growth": 0,
+      "debt_ratio": 104.37,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "대한전선"
     },
     {
       "code": "078930",
@@ -553,30 +564,6 @@
       "name": "리가켐바이오"
     },
     {
-      "code": "001440",
-      "equity": 1980130045247,
-      "total_debt": 2066665504990,
-      "op_growth": 0,
-      "debt_ratio": 104.37,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "대한전선"
-    },
-    {
-      "code": "115180",
-      "equity": 13758147020,
-      "total_debt": 25602149299,
-      "net_income": -7155114328,
-      "op_growth": 0,
-      "roe": -52.01,
-      "debt_ratio": 186.09,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "큐리언트"
-    },
-    {
       "code": "356680",
       "equity": 47074114217,
       "total_debt": 19092808214,
@@ -588,32 +575,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "엑스게이트"
-    },
-    {
-      "code": "092870",
-      "equity": 220910415123,
-      "total_debt": 49461207140,
-      "net_income": 18429163283,
-      "op_growth": 0,
-      "roe": 8.34,
-      "debt_ratio": 22.39,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "엑시콘"
-    },
-    {
-      "code": "468530",
-      "equity": 20395885095,
-      "total_debt": 3908354600,
-      "net_income": -2958346372,
-      "op_growth": 0,
-      "roe": -14.5,
-      "debt_ratio": 19.16,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "프로티나"
     },
     {
       "code": "042700",
@@ -629,6 +590,45 @@
       "name": "한미반도체"
     },
     {
+      "code": "092870",
+      "equity": 220910415123,
+      "total_debt": 49461207140,
+      "net_income": 18429163283,
+      "op_growth": 0,
+      "roe": 8.34,
+      "debt_ratio": 22.39,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "엑시콘"
+    },
+    {
+      "code": "115180",
+      "equity": 13758147020,
+      "total_debt": 25602149299,
+      "net_income": -7155114328,
+      "op_growth": 0,
+      "roe": -52.01,
+      "debt_ratio": 186.09,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "큐리언트"
+    },
+    {
+      "code": "468530",
+      "equity": 20395885095,
+      "total_debt": 3908354600,
+      "net_income": -2958346372,
+      "op_growth": 0,
+      "roe": -14.5,
+      "debt_ratio": 19.16,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "프로티나"
+    },
+    {
       "code": "036930",
       "equity": 616117806158,
       "total_debt": 266261824176,
@@ -642,19 +642,6 @@
       "name": "주성엔지니어링"
     },
     {
-      "code": "086450",
-      "equity": 811707621492,
-      "total_debt": 313663507150,
-      "net_income": 14275883125,
-      "op_growth": 0,
-      "roe": 1.76,
-      "debt_ratio": 38.64,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "동국제약"
-    },
-    {
       "code": "072950",
       "equity": 92261824031,
       "total_debt": 31592913083,
@@ -666,6 +653,19 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "빛샘전자"
+    },
+    {
+      "code": "086450",
+      "equity": 811707621492,
+      "total_debt": 313663507150,
+      "net_income": 14275883125,
+      "op_growth": 0,
+      "roe": 1.76,
+      "debt_ratio": 38.64,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "동국제약"
     },
     {
       "code": "064350",
@@ -692,17 +692,6 @@
       "name": "한화비전"
     },
     {
-      "code": "005380",
-      "equity": 128795398000000,
-      "total_debt": 236613940000000,
-      "op_growth": 0,
-      "debt_ratio": 183.71,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "현대차"
-    },
-    {
       "code": "100790",
       "equity": 379424170250,
       "total_debt": 670706531059,
@@ -712,6 +701,17 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "미래에셋벤처투자"
+    },
+    {
+      "code": "005380",
+      "equity": 128795398000000,
+      "total_debt": 236613940000000,
+      "op_growth": 0,
+      "debt_ratio": 183.71,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "현대차"
     },
     {
       "code": "062040",
@@ -727,19 +727,6 @@
       "name": "산일전기"
     },
     {
-      "code": "032820",
-      "equity": 176855571772,
-      "total_debt": 246760640601,
-      "net_income": -8464765404,
-      "op_growth": 0,
-      "roe": -4.79,
-      "debt_ratio": 139.53,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "우리기술"
-    },
-    {
       "code": "018260",
       "equity": 10400871554274,
       "total_debt": 4349399201781,
@@ -751,6 +738,32 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "삼성에스디에스"
+    },
+    {
+      "code": "010120",
+      "equity": 2579564890657,
+      "total_debt": 3755981385525,
+      "net_income": 142828071653,
+      "op_growth": 0,
+      "roe": 5.54,
+      "debt_ratio": 145.61,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "LS ELECTRIC"
+    },
+    {
+      "code": "064760",
+      "equity": 574325298959,
+      "total_debt": 54645561897,
+      "net_income": 23006505354,
+      "op_growth": 0,
+      "roe": 4.01,
+      "debt_ratio": 9.51,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "티씨케이"
     },
     {
       "code": "257720",
@@ -766,17 +779,17 @@
       "name": "실리콘투"
     },
     {
-      "code": "064760",
-      "equity": 574325298959,
-      "total_debt": 54645561897,
-      "net_income": 23006505354,
+      "code": "032820",
+      "equity": 176855571772,
+      "total_debt": 246760640601,
+      "net_income": -8464765404,
       "op_growth": 0,
-      "roe": 4.01,
-      "debt_ratio": 9.51,
+      "roe": -4.79,
+      "debt_ratio": 139.53,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "티씨케이"
+      "name": "우리기술"
     },
     {
       "code": "050890",
@@ -805,30 +818,17 @@
       "name": "이오테크닉스"
     },
     {
-      "code": "010120",
-      "equity": 2579564890657,
-      "total_debt": 3755981385525,
-      "net_income": 142828071653,
+      "code": "122640",
+      "equity": 157124077023,
+      "total_debt": 99501603756,
+      "net_income": 8279730329,
       "op_growth": 0,
-      "roe": 5.54,
-      "debt_ratio": 145.61,
+      "roe": 5.27,
+      "debt_ratio": 63.33,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "LS ELECTRIC"
-    },
-    {
-      "code": "010060",
-      "equity": 4684593178000,
-      "total_debt": 3458207976000,
-      "net_income": -27085986000,
-      "op_growth": 0,
-      "roe": -0.58,
-      "debt_ratio": 73.82,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "OCI홀딩스"
+      "name": "예스티"
     },
     {
       "code": "222800",
@@ -857,26 +857,30 @@
       "name": "대한광통신"
     },
     {
-      "code": "047050",
-      "net_income": 401814760000,
+      "code": "010060",
+      "equity": 4684593178000,
+      "total_debt": 3458207976000,
+      "net_income": -27085986000,
       "op_growth": 0,
+      "roe": -0.58,
+      "debt_ratio": 73.82,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "포스코인터내셔널"
+      "name": "OCI홀딩스"
     },
     {
-      "code": "122640",
-      "equity": 157124077023,
-      "total_debt": 99501603756,
-      "net_income": 8279730329,
+      "code": "119850",
+      "equity": 237318773692,
+      "total_debt": 191064188625,
+      "net_income": -11411140968,
       "op_growth": 0,
-      "roe": 5.27,
-      "debt_ratio": 63.33,
+      "roe": -4.81,
+      "debt_ratio": 80.51,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "예스티"
+      "name": "지엔씨에너지"
     },
     {
       "code": "189300",
@@ -886,6 +890,15 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "인텔리안테크"
+    },
+    {
+      "code": "047050",
+      "net_income": 401814760000,
+      "op_growth": 0,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "포스코인터내셔널"
     },
     {
       "code": "028300",
@@ -923,19 +936,6 @@
       "name": "LS"
     },
     {
-      "code": "119850",
-      "equity": 237318773692,
-      "total_debt": 191064188625,
-      "net_income": -11411140968,
-      "op_growth": 0,
-      "roe": -4.81,
-      "debt_ratio": 80.51,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "지엔씨에너지"
-    },
-    {
       "code": "322000",
       "equity": 480934132000,
       "total_debt": 151685701000,
@@ -947,19 +947,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "HD현대에너지솔루션"
-    },
-    {
-      "code": "041510",
-      "equity": 1367981005774,
-      "total_debt": 578212181331,
-      "net_income": -2843732043,
-      "op_growth": 0,
-      "roe": -0.21,
-      "debt_ratio": 42.27,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "에스엠"
     },
     {
       "code": "033100",
@@ -975,6 +962,19 @@
       "name": "제룡전기"
     },
     {
+      "code": "403870",
+      "equity": 329327646331,
+      "total_debt": 129258911665,
+      "net_income": 16461459789,
+      "op_growth": 0,
+      "roe": 5.0,
+      "debt_ratio": 39.25,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "HPSP"
+    },
+    {
       "code": "456160",
       "equity": 133074842621,
       "total_debt": 100563248829,
@@ -988,6 +988,32 @@
       "name": "지투지바이오"
     },
     {
+      "code": "041510",
+      "equity": 1367981005774,
+      "total_debt": 578212181331,
+      "net_income": -2843732043,
+      "op_growth": 0,
+      "roe": -0.21,
+      "debt_ratio": 42.27,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "에스엠"
+    },
+    {
+      "code": "336260",
+      "equity": 271005480351,
+      "total_debt": 1065291641596,
+      "net_income": -28009282934,
+      "op_growth": 0,
+      "roe": -10.34,
+      "debt_ratio": 393.09,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "두산퓨얼셀"
+    },
+    {
       "code": "009150",
       "net_income": 485034282910,
       "op_growth": 0,
@@ -995,19 +1021,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "삼성전기"
-    },
-    {
-      "code": "403870",
-      "equity": 329327646331,
-      "total_debt": 129258911665,
-      "net_income": 16461459789,
-      "op_growth": 0,
-      "roe": 5.0,
-      "debt_ratio": 39.25,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "HPSP"
     },
     {
       "code": "112610",
@@ -1062,6 +1075,19 @@
       "name": "티엘비"
     },
     {
+      "code": "277810",
+      "equity": 130859547326,
+      "total_debt": 11370373661,
+      "net_income": -2865489873,
+      "op_growth": 0,
+      "roe": -2.19,
+      "debt_ratio": 8.69,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "레인보우로보틱스"
+    },
+    {
       "code": "456010",
       "equity": 45582786905,
       "total_debt": 22985867159,
@@ -1075,30 +1101,25 @@
       "name": "아이씨티케이"
     },
     {
-      "code": "336260",
-      "equity": 271005480351,
-      "total_debt": 1065291641596,
-      "net_income": -28009282934,
+      "code": "077360",
+      "total_debt": 373645606090,
+      "net_income": 6928315017,
       "op_growth": 0,
-      "roe": -10.34,
-      "debt_ratio": 393.09,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "두산퓨얼셀"
+      "name": "덕산하이메탈"
     },
     {
-      "code": "277810",
-      "equity": 130859547326,
-      "total_debt": 11370373661,
-      "net_income": -2865489873,
+      "code": "174900",
+      "equity": 49624357599,
+      "total_debt": 9578755536,
       "op_growth": 0,
-      "roe": -2.19,
-      "debt_ratio": 8.69,
+      "debt_ratio": 19.3,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "레인보우로보틱스"
+      "name": "앱클론"
     },
     {
       "code": "005290",
@@ -1114,16 +1135,6 @@
       "name": "동진쎄미켐"
     },
     {
-      "code": "077360",
-      "total_debt": 373645606090,
-      "net_income": 6928315017,
-      "op_growth": 0,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "덕산하이메탈"
-    },
-    {
       "code": "281740",
       "equity": 154334442367,
       "total_debt": 268782764717,
@@ -1137,28 +1148,17 @@
       "name": "레이크머티리얼즈"
     },
     {
-      "code": "033780",
-      "equity": 9425247000000,
-      "total_debt": 5317708000000,
-      "net_income": 104124000000,
+      "code": "095610",
+      "equity": 482040066689,
+      "total_debt": 91941022915,
+      "net_income": 11954709776,
       "op_growth": 0,
-      "roe": 1.1,
-      "debt_ratio": 56.42,
+      "roe": 2.48,
+      "debt_ratio": 19.07,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "KT&G"
-    },
-    {
-      "code": "174900",
-      "equity": 49624357599,
-      "total_debt": 9578755536,
-      "op_growth": 0,
-      "debt_ratio": 19.3,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "앱클론"
+      "name": "테스"
     },
     {
       "code": "089030",
@@ -1174,17 +1174,17 @@
       "name": "테크윙"
     },
     {
-      "code": "095610",
-      "equity": 482040066689,
-      "total_debt": 91941022915,
-      "net_income": 11954709776,
+      "code": "033780",
+      "equity": 9425247000000,
+      "total_debt": 5317708000000,
+      "net_income": 104124000000,
       "op_growth": 0,
-      "roe": 2.48,
-      "debt_ratio": 19.07,
+      "roe": 1.1,
+      "debt_ratio": 56.42,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "테스"
+      "name": "KT&G"
     },
     {
       "code": "039200",
@@ -1237,6 +1237,19 @@
       "name": "삼성물산"
     },
     {
+      "code": "011070",
+      "equity": 6146316000000,
+      "total_debt": 6153549000000,
+      "net_income": 95225000000,
+      "op_growth": 0,
+      "roe": 1.55,
+      "debt_ratio": 100.12,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "LG이노텍"
+    },
+    {
       "code": "440110",
       "equity": 99723711805,
       "total_debt": 109159854114,
@@ -1250,17 +1263,14 @@
       "name": "파두"
     },
     {
-      "code": "127120",
-      "equity": 142830656431,
-      "total_debt": 75780741248,
-      "net_income": -9737431976,
+      "code": "066970",
+      "total_debt": 2783831427739,
+      "net_income": -32712790061,
       "op_growth": 0,
-      "roe": -6.82,
-      "debt_ratio": 53.06,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "제이에스링크"
+      "name": "엘앤에프"
     },
     {
       "code": "074600",
@@ -1276,17 +1286,17 @@
       "name": "원익QnC"
     },
     {
-      "code": "011070",
-      "equity": 6146316000000,
-      "total_debt": 6153549000000,
-      "net_income": 95225000000,
+      "code": "127120",
+      "equity": 142830656431,
+      "total_debt": 75780741248,
+      "net_income": -9737431976,
       "op_growth": 0,
-      "roe": 1.55,
-      "debt_ratio": 100.12,
+      "roe": -6.82,
+      "debt_ratio": 53.06,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "LG이노텍"
+      "name": "제이에스링크"
     },
     {
       "code": "272210",
@@ -1302,6 +1312,19 @@
       "name": "한화시스템"
     },
     {
+      "code": "103590",
+      "equity": 700237186000,
+      "total_debt": 981108583000,
+      "net_income": 51422984000,
+      "op_growth": 0,
+      "roe": 7.34,
+      "debt_ratio": 140.11,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "일진전기"
+    },
+    {
       "code": "006360",
       "equity": 5447125000000,
       "total_debt": 11882718000000,
@@ -1313,29 +1336,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "GS건설"
-    },
-    {
-      "code": "066970",
-      "total_debt": 2783831427739,
-      "net_income": -32712790061,
-      "op_growth": 0,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "엘앤에프"
-    },
-    {
-      "code": "267260",
-      "equity": 2309544000000,
-      "total_debt": 3110977000000,
-      "net_income": 184217000000,
-      "op_growth": 0,
-      "roe": 7.98,
-      "debt_ratio": 134.7,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "HD현대일렉트릭"
     },
     {
       "code": "247540",
@@ -1351,17 +1351,30 @@
       "name": "에코프로비엠"
     },
     {
-      "code": "103590",
-      "equity": 700237186000,
-      "total_debt": 981108583000,
-      "net_income": 51422984000,
+      "code": "267260",
+      "equity": 2309544000000,
+      "total_debt": 3110977000000,
+      "net_income": 184217000000,
       "op_growth": 0,
-      "roe": 7.34,
-      "debt_ratio": 140.11,
+      "roe": 7.98,
+      "debt_ratio": 134.7,
       "year": 2026,
       "quarter": "3Q",
       "reprt_code": "11014",
-      "name": "일진전기"
+      "name": "HD현대일렉트릭"
+    },
+    {
+      "code": "121600",
+      "equity": 254095479810,
+      "total_debt": 93070013630,
+      "net_income": 1935952508,
+      "op_growth": 0,
+      "roe": 0.76,
+      "debt_ratio": 36.63,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "나노신소재"
     },
     {
       "code": "058470",
@@ -1387,6 +1400,19 @@
       "name": "사피엔반도체"
     },
     {
+      "code": "000720",
+      "equity": 10932994000000,
+      "total_debt": 16348379000000,
+      "net_income": 47116000000,
+      "op_growth": 0,
+      "roe": 0.43,
+      "debt_ratio": 149.53,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "현대건설"
+    },
+    {
       "code": "204620",
       "equity": 171400903374,
       "total_debt": 38822509782,
@@ -1398,19 +1424,6 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "글로벌텍스프리"
-    },
-    {
-      "code": "121600",
-      "equity": 254095479810,
-      "total_debt": 93070013630,
-      "net_income": 1935952508,
-      "op_growth": 0,
-      "roe": 0.76,
-      "debt_ratio": 36.63,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "나노신소재"
     },
     {
       "code": "323280",
@@ -1439,32 +1452,6 @@
       "name": "키움증권"
     },
     {
-      "code": "000720",
-      "equity": 10932994000000,
-      "total_debt": 16348379000000,
-      "net_income": 47116000000,
-      "op_growth": 0,
-      "roe": 0.43,
-      "debt_ratio": 149.53,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "현대건설"
-    },
-    {
-      "code": "066570",
-      "equity": 29562444000000,
-      "total_debt": 41186627000000,
-      "net_income": 708407000000,
-      "op_growth": 0,
-      "roe": 2.4,
-      "debt_ratio": 139.32,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "LG전자"
-    },
-    {
       "code": "098460",
       "net_income": -6813452563,
       "op_growth": 0,
@@ -1472,6 +1459,19 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "고영"
+    },
+    {
+      "code": "005830",
+      "equity": 13351452000000,
+      "total_debt": 65599585000000,
+      "net_income": 444013000000,
+      "op_growth": 0,
+      "roe": 3.33,
+      "debt_ratio": 491.33,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "DB손해보험"
     },
     {
       "code": "290550",
@@ -1485,6 +1485,19 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "디케이티"
+    },
+    {
+      "code": "066570",
+      "equity": 29562444000000,
+      "total_debt": 41186627000000,
+      "net_income": 708407000000,
+      "op_growth": 0,
+      "roe": 2.4,
+      "debt_ratio": 139.32,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "LG전자"
     },
     {
       "code": "252990",
@@ -1513,17 +1526,6 @@
       "name": "대덕전자"
     },
     {
-      "code": "016360",
-      "equity": 8964685956450,
-      "total_debt": 81716570382500,
-      "op_growth": 0,
-      "debt_ratio": 911.54,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "삼성증권"
-    },
-    {
       "code": "241710",
       "equity": 330860367839,
       "total_debt": 431088555984,
@@ -1535,6 +1537,17 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "코스메카코리아"
+    },
+    {
+      "code": "016360",
+      "equity": 8964685956450,
+      "total_debt": 81716570382500,
+      "op_growth": 0,
+      "debt_ratio": 911.54,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "삼성증권"
     },
     {
       "code": "007810",
@@ -1550,32 +1563,6 @@
       "name": "코리아써키트"
     },
     {
-      "code": "007660",
-      "equity": 908155429672,
-      "total_debt": 595703190711,
-      "net_income": 65014298575,
-      "op_growth": 0,
-      "roe": 7.16,
-      "debt_ratio": 65.59,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "이수페타시스"
-    },
-    {
-      "code": "005830",
-      "equity": 13351452000000,
-      "total_debt": 65599585000000,
-      "net_income": 444013000000,
-      "op_growth": 0,
-      "roe": 3.33,
-      "debt_ratio": 491.33,
-      "year": 2026,
-      "quarter": "3Q",
-      "reprt_code": "11014",
-      "name": "DB손해보험"
-    },
-    {
       "code": "036710",
       "equity": 445456622243,
       "total_debt": 1413477893374,
@@ -1587,6 +1574,19 @@
       "quarter": "3Q",
       "reprt_code": "11014",
       "name": "심텍홀딩스"
+    },
+    {
+      "code": "007660",
+      "equity": 908155429672,
+      "total_debt": 595703190711,
+      "net_income": 65014298575,
+      "op_growth": 0,
+      "roe": 7.16,
+      "debt_ratio": 65.59,
+      "year": 2026,
+      "quarter": "3Q",
+      "reprt_code": "11014",
+      "name": "이수페타시스"
     }
   ]
 }
